@@ -2,7 +2,7 @@
 
 How accurately can tomorrow's US electricity demand be forecast with public data, and how do statistical and machine-learning models compare with the forecasts grid operators publish?
 
-This started as the SP25BUAN690AB Applied Analytics Practicum project at Sacred Heart University (Spring 2025). The analysis has since been reworked. The original averaged demand across utilities instead of summing it, scored Prophet against the wrong dates, ran its LIME explanation on random numbers, compared a one-day-ahead XGBoost with a 30-day-ahead SARIMA, and used a hand-typed table of monthly "weather" labels. The original notebook is kept in `original/` for reference.
+This started as the SP25BUAN690AB Applied Analytics Practicum project at Sacred Heart University (Spring 2025). The analysis has since been reworked. The original averaged demand across utilities instead of summing it, scored Prophet against the wrong dates, ran its LIME explanation on random numbers, compared a one-day-ahead XGBoost with a 30-day-ahead SARIMA, and used a hand-typed table of monthly "weather" labels.
 
 ## Results
 
@@ -57,7 +57,6 @@ With perfect weather knowledge, the ensemble scores 0.96%.
 | `data/holidays.csv` | The 11 US federal holidays, 2020–2024 |
 | `data/operator_forecast_excluded.csv` | The 7 balancing authorities left out of the operator benchmark, with their bias |
 | `data/raw/holidays/` | Raw holiday files from the original project |
-| `original/` | The original course notebook and its placeholder weather table, kept for comparison |
 
 ## How to run
 
