@@ -1,0 +1,6 @@
+# Raw EIA-930 files are ~415 MB; prepare_data.py rebuilds data/*.csv from them.
+data/raw/eia930/
+
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
