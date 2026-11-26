@@ -4,3 +4,7 @@ data/raw/eia930/
 .DS_Store
 __pycache__/
 .ipynb_checkpoints/
+
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
